@@ -1,0 +1,8 @@
+# Tested on Windows 11, Python 3.12, RTX 5080 Laptop (driver 591.86, CUDA 13.1).
+# Install torch first from the PyTorch index that matches the GPU driver (see README.md), then:
+#   pip install -r requirements.txt
+torch==2.14.1
+nvidia-physicsnemo==2.3.0
+warp-lang==1.20.0
+numpy==2.5.5
+pandas==3.1.2

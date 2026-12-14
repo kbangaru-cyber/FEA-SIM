@@ -1,0 +1,92 @@
+{
+ "228": {
+  "seconds": 4.62,
+  "steps": {
+   "LIRE_MAILLAGE": 0.76,
+   "AFFE_MODELE": 0.35,
+   "DEFI_MATERIAU": 0.01,
+   "AFFE_MATERIAU": 0.0,
+   "AFFE_CHAR_MECA": 0.52,
+   "MECA_STATIQUE": 1.83,
+   "CALC_CHAMP": 1.15
+  },
+  "mesh_nodes": 28041,
+  "surface_nodes": 13179,
+  "stress_vs_dataset_percent": 1.5351101741595572e-05
+ },
+ "9": {
+  "seconds": 15.07,
+  "steps": {
+   "LIRE_MAILLAGE": 3.71,
+   "AFFE_MODELE": 1.21,
+   "DEFI_MATERIAU": 0.0,
+   "AFFE_MATERIAU": 0.01,
+   "AFFE_CHAR_MECA": 2.2399999999999998,
+   "MECA_STATIQUE": 7.13,
+   "CALC_CHAMP": 0.77
+  },
+  "mesh_nodes": 97030,
+  "surface_nodes": 38322,
+  "stress_vs_dataset_percent": 1.2724945103595801e-05
+ },
+ "165": {
+  "seconds": 6.18,
+  "steps": {
+   "LIRE_MAILLAGE": 1.26,
+   "AFFE_MODELE": 0.53,
+   "DEFI_MATERIAU": 0.01,
+   "AFFE_MATERIAU": 0.0,
+   "AFFE_CHAR_MECA": 0.78,
+   "MECA_STATIQUE": 3.2,
+   "CALC_CHAMP": 0.4
+  },
+  "mesh_nodes": 44948,
+  "surface_nodes": 19496,
+  "stress_vs_dataset_percent": 1.646737985330751e-05
+ },
+ "148": {
+  "seconds": 20.74,
+  "steps": {
+   "LIRE_MAILLAGE": 5.43,
+   "AFFE_MODELE": 1.48,
+   "DEFI_MATERIAU": 0.0,
+   "AFFE_MATERIAU": 0.01,
+   "AFFE_CHAR_MECA": 3.0,
+   "MECA_STATIQUE": 9.81,
+   "CALC_CHAMP": 1.01
+  },
+  "mesh_nodes": 129260,
+  "surface_nodes": 50994,
+  "stress_vs_dataset_percent": 1.4316795060823746e-05
+ },
+ "383": {
+  "seconds": 5.37,
+  "steps": {
+   "LIRE_MAILLAGE": 1.14,
+   "AFFE_MODELE": 0.55,
+   "DEFI_MATERIAU": 0.0,
+   "AFFE_MATERIAU": 0.0,
+   "AFFE_CHAR_MECA": 0.48000000000000004,
+   "MECA_STATIQUE": 2.85,
+   "CALC_CHAMP": 0.35
+  },
+  "mesh_nodes": 40739,
+  "surface_nodes": 17054,
+  "stress_vs_dataset_percent": 1.605337763449237e-05
+ },
+ "413": {
+  "seconds": 19.05,
+  "steps": {
+   "LIRE_MAILLAGE": 4.72,
+   "AFFE_MODELE": 1.49,
+   "DEFI_MATERIAU": 0.0,
+   "AFFE_MATERIAU": 0.0,
+   "AFFE_CHAR_MECA": 1.56,
+   "MECA_STATIQUE": 10.08,
+   "CALC_CHAMP": 1.2
+  },
+  "mesh_nodes": 116954,
+  "surface_nodes": 37773,
+  "stress_vs_dataset_percent": 1.554603517036913e-05
+ }
+}

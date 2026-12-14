@@ -1,0 +1,112 @@
+Complexity
+Cost increase
+Time consumption
+Tooling difficulty
+Material incompatibility
+Process variability
+Yield loss
+Defect rate
+Rework requirement
+Scrap volume
+Lead time extension
+Supply chain disruption
+Regulatory non-compliance
+Design-for-manufacturing challenge
+Insufficient clearance
+Interference fit
+Misalignment
+Tolerance stack‑up
+Dimensional drift
+Wear
+Corrosion
+Thermal expansion mismatch
+Assembly difficulty
+Contact pressure
+Stress concentration
+Undercutting
+Burr formation
+Edge damage
+Roughness
+Waviness
+Unevenness
+Scratches
+Pits
+Contamination
+Oxidation
+Microcracks
+Adhesion failure
+Coating delamination
+Abrasive particles
+Dust accumulation
+Debris presence
+Foreign matter inclusion
+Surface fatigue
+Structural weakness
+Single-point failure
+Limited repairability
+Weight imbalance
+Stiffness reduction
+Vibration sensitivity
+Heat dissipation issue
+Integration constraint
+Compatibility problem
+Scalability limitation
+Slip hazard
+Low grip
+Increased wear from sliding
+Reduced bonding area
+Poor adhesion
+Susceptible to contaminants
+Static charge build‑up
+Decreased friction causing slippage
+Bearing galloping
+Noise generation
+Lubrication film breakdown
+Brittleness
+Fatigue crack initiation
+Creep tendency
+Plastic deformation
+Overload condition
+Load path inefficiency
+Anisotropic behavior
+Residual stresses
+Weld cracking
+Galvanic corrosion
+Temperature-induced weakening
+Aging degradation
+Inadequate reinforcement
+Improper loading
+Environmental exposure
+Humidity ingress
+UV radiation damage
+Chemical attack
+Mechanical shock
+Vibrations
+Thermal cycling
+Pitting corrosion
+Erosion
+Fouling
+Biofouling
+Scaling
+Rust
+Oxidative deterioration
+Embrittlement
+Warping
+Distortion
+Out-of-roundness
+Misfit
+Packaging damage
+Shipping damage
+Storage instability
+Handling mishap
+Operator error
+Training deficit
+Documentation gap
+Quality lapse
+Inspection failure
+Measurement inaccuracy
+Calibration drift
+Statistical variance
+Nonconformance
+Audit finding
+Pending corrective action

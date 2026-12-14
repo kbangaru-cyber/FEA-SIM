@@ -1,0 +1,16 @@
+{
+ "note": "RMS over training cases (split=train, unstable=0), each case weighted equally. disp RMS is per component (sqrt of mean |u|^2 / 3). Divide targets by these.",
+ "n_cases": 12024,
+ "disp_rms_mm": {
+  "ver": 0.6839114353577045,
+  "hor": 0.5574362768855308,
+  "dia": 0.38726716015963975,
+  "tor": 0.18327734968710738
+ },
+ "vm_rms_mpa": {
+  "ver": 415.5974225480538,
+  "hor": 402.1053310601155,
+  "dia": 312.0774094784008,
+  "tor": 221.7700846177185
+ }
+}

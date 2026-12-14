@@ -1,0 +1,51 @@
+{
+  "datasets": [
+    {
+      "manifests": "stp_Manifest-LHS",
+      "scores": [
+        { 
+          "name": "scored_results_p1.csv", 
+          "critic" : [
+            "Manufacturability",
+            "Surface Clearence",
+            "Surface Texture",
+            "mono-body",
+            "uni-body",
+            "Smooth Surface",
+            "Good Strength"
+            ], 
+          "n_keywords_set" : "llm_keywords.txt", 
+          "prompt": "Could you describe this red object's surface condition as detail as possible and some Geometry Complexity? Answer:" 
+        },
+        { 
+          "name": "scored_results_p11l.csv", 
+          "critic" : [
+            "Manufacturability",
+            "Surface Clearence",
+            "Surface Texture",
+            "mono-body",
+            "uni-body",
+            "Smooth Surface",
+            "Good Strength"
+            ], 
+          "n_keywords_set" : "llm_keywords.txt", 
+          "prompt": "[llava]Question: Do not use word \"no\". Describe the red object's surface roughness as details. Do not use \"no\". Answer:" 
+        },
+        { 
+          "name": "scored_results_P0.csv", 
+          "critic" : [
+            "Manufacturability",
+            "Surface Clearence",
+            "Surface Texture",
+            "mono-body",
+            "uni-body",
+            "Smooth Surface",
+            "Good Strength"
+            ], 
+          "n_keywords_set" : "llm_keywords.txt", 
+          "prompt": "Question: Could you descrive this red object's surface condition and holes over surface? Answer:" 
+        }
+      ]
+    }    
+  ]
+}

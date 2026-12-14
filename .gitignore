@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+data/
+TO_Train/dataset/deepjebpp/
+TO_Train/dataset/simjeb/
+TO_Train/model/cache/
+TO_Train/model/runs/*/last.pt
+TO_Train/model/runs/*.log
+*.tmp
+solver_check/simjeb_*/*
+!solver_check/simjeb_148/comparison.json
+viz/simjeb_stress_prediction.gif
+viz/simjeb_stress_geo1_geo8_aster.gif
+viz/hero_simjeb.gif
+viz/*_still.png

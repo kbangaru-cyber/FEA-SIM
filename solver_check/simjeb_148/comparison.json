@@ -1,0 +1,90 @@
+{
+ "Vertical": {
+  "nodes compared": 129260,
+  "displacement rel L2 %": 1.7236883819962812e-05,
+  "max |U| mm (dataset, aster)": [
+   2.4907183927271985,
+   2.4907183847577574
+  ],
+  "vm (element avg) rel L2 % all nodes": 2.4439474100433727,
+  "vm (element avg) rel L2 % surface": 1.2260981621357736,
+  "vm (tensor avg) rel L2 % all nodes": 1.2338468494124579e-05,
+  "vm (tensor avg) rel L2 % surface": 1.3633954363265229e-05,
+  "p95 vm MPa (dataset, elem, tensor)": [
+   674.829385,
+   678.4225724295148,
+   674.8293504188129
+  ],
+  "max vm MPa (dataset, elem, tensor)": [
+   1719.315,
+   1794.9912037661015,
+   1719.3149733194175
+  ]
+ },
+ "Horizontal": {
+  "nodes compared": 129260,
+  "displacement rel L2 %": 1.733988441261743e-05,
+  "max |U| mm (dataset, aster)": [
+   1.8942636591079804,
+   1.8942640017872983
+  ],
+  "vm (element avg) rel L2 % all nodes": 2.1988441795621845,
+  "vm (element avg) rel L2 % surface": 1.1615505182503432,
+  "vm (tensor avg) rel L2 % all nodes": 1.1007761709763254e-05,
+  "vm (tensor avg) rel L2 % surface": 1.046320422755645e-05,
+  "p95 vm MPa (dataset, elem, tensor)": [
+   467.65398999999996,
+   470.4252737579568,
+   467.65395467618214
+  ],
+  "max vm MPa (dataset, elem, tensor)": [
+   1225.197,
+   1255.8321750991634,
+   1225.1966662005382
+  ]
+ },
+ "Diagonal": {
+  "nodes compared": 129260,
+  "displacement rel L2 %": 8.384577732868501e-06,
+  "max |U| mm (dataset, aster)": [
+   0.8692326815215834,
+   0.8692326485128883
+  ],
+  "vm (element avg) rel L2 % all nodes": 2.103802471453576,
+  "vm (element avg) rel L2 % surface": 1.2339594559704787,
+  "vm (tensor avg) rel L2 % all nodes": 1.1962682481126875e-05,
+  "vm (tensor avg) rel L2 % surface": 1.1281589690958823e-05,
+  "p95 vm MPa (dataset, elem, tensor)": [
+   367.2975299999997,
+   368.93408835841547,
+   367.29751313928796
+  ],
+  "max vm MPa (dataset, elem, tensor)": [
+   792.3448,
+   793.2559848720211,
+   792.3447916639474
+  ]
+ },
+ "Torsion": {
+  "nodes compared": 129260,
+  "displacement rel L2 %": 1.5669235884251966e-05,
+  "max |U| mm (dataset, aster)": [
+   0.2839421782252903,
+   0.28394217487818213
+  ],
+  "vm (element avg) rel L2 % all nodes": 2.2771121743974483,
+  "vm (element avg) rel L2 % surface": 1.4685908345012377,
+  "vm (tensor avg) rel L2 % all nodes": 1.5279635768290956e-05,
+  "vm (tensor avg) rel L2 % surface": 1.5410485620426413e-05,
+  "p95 vm MPa (dataset, elem, tensor)": [
+   112.67073499999996,
+   113.7995253533419,
+   112.67069256646812
+  ],
+  "max vm MPa (dataset, elem, tensor)": [
+   364.2109,
+   367.3456909491243,
+   364.2108602257622
+  ]
+ }
+}
